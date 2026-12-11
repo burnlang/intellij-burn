@@ -11,6 +11,7 @@
         <li>Find usages, highlight usages, rename across files and workspace symbols</li>
         <li>Formatting and quick fixes</li>
         <li>Run, run natively and build from the editor</li>
+        <li>A debugger with breakpoints, stepping, the call stack and variables (<code>burn debug --dap</code>)</li>
         <li>Reload Burn Project (<code>ash sync</code>) like a Gradle sync, with a prompt when <code>burn.toml</code> changes</li>
     </ul>
     <p>The language features come from <code>burn lsp</code>. The plugin finds <code>burn</code> on your <code>PATH</code>,
@@ -36,6 +37,9 @@
             ]]></description>
         </server>
         <fileNamePatternMapping patterns="*.bn" serverId="burn" languageId="burn"/>
+        <debugAdapterServer id="burn"
+                            name="Burn"
+                            factoryClass="dev.burnlang.intellij.BurnDebugAdapterDescriptorFactory"/>
     </extensions>
 
     <projectListeners>

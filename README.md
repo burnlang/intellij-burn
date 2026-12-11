@@ -9,6 +9,11 @@ find usages, implementations, rename, formatting and quick fixes. **Tools | Burn
 library sources. **Reload Burn Project** runs `ash sync` and restarts the language server, like a Gradle sync;
 after `burn.toml` changes, its editor shows a **Load Burn Changes** banner.
 
+**Debugging** uses `burn debug --dap` (Burn with the debugger, from December 2026) through LSP4IJ's debugger: set
+breakpoints in a `.bn` file, then right-click it and choose **Debug**, or create a **Debug Adapter Protocol** run
+configuration with the **Burn** server and the file to debug. Stepping, the call stack, variables and hovers work; the
+program's output appears in the console.
+
 ```sh
 gradle buildPlugin
 ```
